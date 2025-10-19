@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    /* background-color: black; */
+    background-image: linear-gradient(to right, black,rgb(90, 90, 90));
+    color: white;
+    padding: 10px;
+    align-items: center;
+}
+.logo {
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: "Dancing Script", cursive;
+}
+
+nav ul {
+    display: flex;
+    gap: 17px;
+}
+
+nav ul li {
+    list-style-type: none;
+    font-family: "Titillium Web", sans-serif;
+    font-size: 14px;
+}
+
+.hero {
+    background-color: rgb(255, 255, 75);
+    height: 85vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.hero-left .one {
+    font-size: 60px; 
+    font-family: "Titillium Web", sans-serif;
+    padding-left: 150px;
+
+}
+
+.hero-left .two {
+    font-size: 40px;
+     font-family: "Titillium Web", sans-serif;
+     padding-left: 150px;
+}
+
+.button-container1 {
+    padding-left: 150px;
+    padding-top: 10px;
+}
+
+.btn {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.hero-right {
+    padding-right: 150px;
+}
+
+.hero-right .right-one {
+    /* padding-right: 150px; */
+    border-radius: 15px;
+}
+
+.about {
+    padding: 100px;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row-reverse;
+    height: 65vh;
+    border: 3px solid black;
+}
+
+.about .about-left {
+  background-color: yellow;
+  width: 500px;       
+  height: 300px;     
+  display: inline-grid;
+  justify-content: center;  
+  align-items: center;   
+  text-align: center;    
+  padding: 20px;           
+  font-family: "Titillium Web", sans-serif;
+  border-radius: 0px 40px 0px 40px;
+  color: black;
+}
+
+.img2 {
+    border-radius: 40px;
+}
+.a3 {
+    background-color: white;
+    height: 50px;
+}
